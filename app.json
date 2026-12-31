@@ -32,6 +32,12 @@
           "microphonePermission": "Piyano notalarını algılamak için mikrofon izni gerekiyor."
         }
       ]
-    ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "58a36c89-7346-4813-b817-a75d3cb9f81d"
+      }
+    },
+    "owner": "nadmez"
   }
 }
