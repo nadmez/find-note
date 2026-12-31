@@ -1,0 +1,25 @@
+{
+  "name": "find-note",
+  "version": "1.0.0",
+  "main": "index.js",
+  "dependencies": {
+    "expo": "~58.1.5",
+    "expo-dev-client": "~58.0.23",
+    "expo-status-bar": "~58.0.6",
+    "react": "19.3.0",
+    "react-native": "0.88.2",
+    "react-native-svg": "15.16.0",
+    "react-native-tuner-engine": "^1.7.0"
+  },
+  "scripts": {
+    "start": "expo start --dev-client",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web",
+    "test": "vitest run"
+  },
+  "private": true,
+  "devDependencies": {
+    "vitest": "^5.1.2"
+  }
+}
